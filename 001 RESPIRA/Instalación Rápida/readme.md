@@ -48,7 +48,9 @@ El montaje de los componentes de la plataforma respira es sencillo, y no requier
 
 2. Introducir el módulo ESP32 en la placa de conexiones, asegurándose de que la orientación es correcta
 
-3. Conectar el cableado con las tomas correspondientes de la placa de conexiones, de acuerdo al esquema de montaje (main/001%20RESPIRA/resources/images/04_EsquemaConexionado.png). Este es el listado de conexiones:
+3. Conectar el cableado con las tomas correspondientes de la placa de conexiones, de acuerdo al esquema de montaje: ![conexionado]
+  
+5. Este es el listado de conexiones:
 
    - SPS30 pin1 – 5V
 
@@ -74,11 +76,11 @@ El montaje de los componentes de la plataforma respira es sencillo, y no requier
 
    - DHT22 GND – GND
 
-4. Colocar los componentes en la pieza interior de la carcasa, y fijar mediante los tornillos M2. La placa ESP32 va en un lado, los sensores en el contrario: se puede identificar cual es cual, porque el sensor SPS30 tiene un encaje único. Antes de eso, se pueden cortar los cables para ajustar su longitud y dar un aspecto más estético. El resultado final debería ser el siguiente: \[img anverso\] \[img reverso\]
+6. Colocar los componentes en la pieza interior de la carcasa, y fijar mediante los tornillos M2. La placa ESP32 va en un lado, los sensores en el contrario: se puede identificar cual es cual, porque el sensor SPS30 tiene un encaje único. Antes de eso, se pueden cortar los cables para ajustar su longitud y dar un aspecto más estético. El resultado final debería ser el siguiente: \[img anverso\] \[img reverso\]
 
-5. Colocar la pieza interior de la carcasa, con todos los componentes ya fijados, dentro de la pieza exterior, asegurando que no sobresale ningún cable, y que el puerto usb de la placa queda alineado con el hueco correspondiente en la carcasa. Atornillar con los tornillos M3.
+7. Colocar la pieza interior de la carcasa, con todos los componentes ya fijados, dentro de la pieza exterior, asegurando que no sobresale ningún cable, y que el puerto usb de la placa queda alineado con el hueco correspondiente en la carcasa. Atornillar con los tornillos M3.
 
-6. Ajustar y atornillar las tapas frontal y trasera
+8. Ajustar y atornillar las tapas frontal y trasera
 
 
 ## Plataforma Sensoriza
@@ -145,3 +147,6 @@ Una vez cargado el programa, se puede desconectar la placa. En ese caso, será n
 El último paso necesario será conectar el dispositivo a una red WiFi cercana. Cuando se incializa por primera vez, la estación RESPIRA genera un punto de conexión WiFi, al que se puede acceder directamente desde un móvil u ordenador. Una vez conectado, un prompt dirigirá automáticamente a un portal (dirección [http://192.168.4.1](http://192.168.4.1/)). Ahí aparecerán todas las redes WiFi disponibles. Seleccionar una, e introducir las credenciales. Una vez guardados los cambios, la estación se conectará automáticamente con dicha red. En caso de no encontrarla, volverá a generar un punto de conexión WiFi, a la espera de volver a ser configurada.
 
 Cada vez que la estación se enciende, requiere un minuto para precalentar el sensor de gases. Una vez terminado este proceso, realizará una primera lectura; el tiempo entre lecturas y envíos subsecuentes viene marcado por los parámetros SAMPLING\_INTERVAL y TX\_INTERVAL del archivo config.h, respectivamente.
+
+
+[conexionado]: https://github.com/FiwareSpace/Sensoriza/blob/main/001%20RESPIRA/resources/images/04_EsquemaConexionado.png "Esquema de conexiones"
