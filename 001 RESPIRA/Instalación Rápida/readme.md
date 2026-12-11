@@ -21,19 +21,19 @@
 
 Una estación RESPIRA consta de los elementos listados a continuación:
 
-- Modulo microcontrolador NodeMCU ESP32 ([https://tienda.bricogeek.com/arduino-compatibles/1917-nodemcu-esp32-wroom-wifi-bluetooth-usb-c.html?srsltid=AY6E9634nOptzTN6o8Pu2Ps\_pJlJnVpmWSNdYBh07v5mtN-4e8ZCBOuk](https://tienda.bricogeek.com/arduino-compatibles/1917-nodemcu-esp32-wroom-wifi-bluetooth-usb-c.html?srsltid=AY6E9634nOptzTN6o8Pu2Ps_pJlJnVpmWSNdYBh07v5mtN-4e8ZCBOuk))
+- [Modulo microcontrolador NodeMCU ESP32](https://tienda.bricogeek.com/arduino-compatibles/1917-nodemcu-esp32-wroom-wifi-bluetooth-usb-c.html?srsltid=AY6E9634nOptzTN6o8Pu2Ps_pJlJnVpmWSNdYBh07v5mtN-4e8ZCBOuk)
 
-- Sensor de temperatura y humedad DHT22 ([https://tienda.bricogeek.com/sensores-temperatura/1839-modulo-sensor-temperatura-y-humedad-dht22-am2302.html?srsltid=AY6E962w7tbvPDVqLEyIGUwvZAXj6fvu8uep5w3PAWAwU9TgIILnOTMT](https://tienda.bricogeek.com/sensores-temperatura/1839-modulo-sensor-temperatura-y-humedad-dht22-am2302.html?srsltid=AY6E962w7tbvPDVqLEyIGUwvZAXj6fvu8uep5w3PAWAwU9TgIILnOTMT))
+- [Sensor de temperatura y humedad DHT22](https://tienda.bricogeek.com/sensores-temperatura/1839-modulo-sensor-temperatura-y-humedad-dht22-am2302.html?srsltid=AY6E962w7tbvPDVqLEyIGUwvZAXj6fvu8uep5w3PAWAwU9TgIILnOTMT)
 
-- Sensor de particulas SPS30 ([https://sensirion.com/products/catalog/SPS30](https://sensirion.com/products/catalog/SPS30))
+- [Sensor de particulas SPS30](https://sensirion.com/products/catalog/SPS30))
 
-- Sensor de gases Grove – Multichannel Gas Sensor v2 ([https://wiki.seeedstudio.com/Grove-Multichannel-Gas-Sensor-V2/](https://wiki.seeedstudio.com/Grove-Multichannel-Gas-Sensor-V2/))
+- [Sensor de gases Grove – Multichannel Gas Sensor v2](https://wiki.seeedstudio.com/Grove-Multichannel-Gas-Sensor-V2/)
 
-- Placa de conexiones ESP32 NodeMCU de 38 pines ([https://tienda.bricogeek.com/arduino-compatibles/1997-adaptador-terminales-para-nodemcu-esp32-38-pines.html?gad\_source=5&gad\_campaignid=17337431439&gclid=EAIaIQobChMIvfiaodDImAMVVpRQBh0AbzHaEAQYASABEgIhyvD\_BwE](https://tienda.bricogeek.com/arduino-compatibles/1997-adaptador-terminales-para-nodemcu-esp32-38-pines.html?gad_source=5&gad_campaignid=17337431439&gclid=EAIaIQobChMIvfiaodDImAMVVpRQBh0AbzHaEAQYASABEgIhyvD_BwE))
+- [Placa de conexiones ESP32 NodeMCU de 38 pines](https://tienda.bricogeek.com/arduino-compatibles/1997-adaptador-terminales-para-nodemcu-esp32-38-pines.html?gad_source=5&gad_campaignid=17337431439&gclid=EAIaIQobChMIvfiaodDImAMVVpRQBh0AbzHaEAQYASABEgIhyvD_BwE)
 
 - Cableado (correspondientes a los sensores y cables DuPont macho-hembra standard)
 
-- Carcasa impresa en 3d (\[archivo para impresión 3d\]), con sección interior, exterior, frontal y trasera
+- Carcasa impresa en 3d, con sección interior, exterior, frontal y trasera
 
 - Tornillos M2 y M3
 
