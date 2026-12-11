@@ -3,15 +3,15 @@
 
 **Contenidos:**
 
-[Material	2](#__RefHeading___Toc161_732659788)
+[Material](#__RefHeading___Toc161_732659788)
 
-[Montaje	3](#__RefHeading___Toc163_732659788)
+[Montaje](#__RefHeading___Toc163_732659788)
 
-[Plataforma Sensoriza	4](#__RefHeading___Toc1611_732659788)
+[Plataforma Sensoriza](#__RefHeading___Toc1611_732659788)
 
-[Programación	5](#__RefHeading___Toc169_732659788)
+[Programación](#__RefHeading___Toc169_732659788)
 
-[Configuración del Dispositivo	6](#__RefHeading___Toc737_732659788)
+[Configuración del Dispositivo](#__RefHeading___Toc737_732659788)
 
 
 
@@ -48,7 +48,7 @@ El montaje de los componentes de la plataforma respira es sencillo, y no requier
 
 2. Introducir el módulo ESP32 en la placa de conexiones, asegurándose de que la orientación es correcta
 
-3. Conectar el cableado con las tomas correspondientes de la placa de conexiones, de acuerdo al esquema de montaje \[imagen\_esquema\_montaje\]. Este es el listado de conexiones:
+3. Conectar el cableado con las tomas correspondientes de la placa de conexiones, de acuerdo al esquema de montaje (main/001%20RESPIRA/resources/images/04_EsquemaConexionado.png). Este es el listado de conexiones:
 
    - SPS30 pin1 – 5V
 
