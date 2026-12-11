@@ -110,7 +110,7 @@ Con esto, el dispositivo ya estará publicado en la plataforma, y solo es necesa
 
 Para programar el dispositivo RESPIRA, es conveniente utilizar el IDE Arduino. Esta guía paso a paso utilizara esta herramienta.
 
-Todos los elementos utilizados, tanto programa Arduino como bibliotecas correspondientes, está disponible aquí: \[url github respira\]
+Todos los elementos utilizados, tanto programa Arduino como bibliotecas correspondientes, está disponible aquí: [https://github.com/FiwareSpace/Sensoriza/tree/main/001%20RESPIRA/Software](https://github.com/FiwareSpace/Sensoriza/tree/main/001%20RESPIRA/Software)
 
 Paso a paso:
 
