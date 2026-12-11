@@ -76,7 +76,7 @@ El montaje de los componentes de la plataforma respira es sencillo, y no requier
 
    - DHT22 GND – GND
 
-6. Colocar los componentes en la pieza interior de la carcasa, y fijar mediante los tornillos M2. La placa ESP32 va en un lado, los sensores en el contrario: se puede identificar cual es cual, porque el sensor SPS30 tiene un encaje único. Antes de eso, se pueden cortar los cables para ajustar su longitud y dar un aspecto más estético. El resultado final debería ser el siguiente: \[img anverso\] \[img reverso\]
+6. Colocar los componentes en la pieza interior de la carcasa, y fijar mediante los tornillos M2. La placa ESP32 va en un lado, los sensores en el contrario: se puede identificar cual es cual, porque el sensor SPS30 tiene un encaje único. Antes de eso, se pueden cortar los cables para ajustar su longitud y dar un aspecto más estético. El resultado final debería ser el siguiente: ![int_anverso] ![int_reverso]
 
 7. Colocar la pieza interior de la carcasa, con todos los componentes ya fijados, dentro de la pieza exterior, asegurando que no sobresale ningún cable, y que el puerto usb de la placa queda alineado con el hueco correspondiente en la carcasa. Atornillar con los tornillos M3.
 
@@ -150,3 +150,5 @@ Cada vez que la estación se enciende, requiere un minuto para precalentar el se
 
 
 [conexionado]: https://github.com/FiwareSpace/Sensoriza/blob/main/001%20RESPIRA/resources/images/04_EsquemaConexionado.png "Esquema de conexiones"
+[int_anverso]: https://github.com/FiwareSpace/Sensoriza/blob/main/001%20RESPIRA/resources/images/10_Interior_conectado_anverso.jpg "Interior Anverso"
+[int_reverso]: https://github.com/FiwareSpace/Sensoriza/blob/main/001%20RESPIRA/resources/images/10b_Interior_conectado_reverso.jpg "Interior Reverso"
